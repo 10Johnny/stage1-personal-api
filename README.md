@@ -1,81 +1,35 @@
 \# Stage 1 Personal API
 
-
-
 This is a simple personal API built with Flask for HNG Stage 1.
 
+## Project Overview
 
+This project is a lightweight personal API built with Python Flask and deployed on a Linux server using Gunicorn, systemd, Nginx reverse proxy, and HTTPS with Let's Encrypt.
 
-\## Local Setup
+The API provides three endpoints:
 
+- `GET /`
+- `GET /health`
+- `GET /me`
 
+All endpoints return JSON responses with HTTP status code `200`.
 
-1\. Clone the repository
+## Tech Stack
 
-2\. Create a virtual environment
+- Python
+- Flask
+- Gunicorn
+- systemd
+- Nginx
+- Ubuntu Linux
+- AWS EC2
+- DuckDNS
+- Let's Encrypt / Certbot
 
-3\. Activate the virtual environment
+## Local Setup
 
-4\. Install dependencies
-
-5\. Run the app
-
-
+### 1. Clone the repository
 
 ```bash
-
-python -m venv venv
-
-venv\\Scripts\\activate
-
-pip install -r requirements.txt
-
-python app.py
-Endpoints
-
-GET /
-
-
-
-Returns:
-
-
-
-{
-
-&#x20; "message": "API is running"
-
-}
-
-GET /health
-
-
-
-Returns:
-
-
-
-{
-
-&#x20; "message": "healthy"
-
-}
-
-GET /me
-
-
-
-Returns:
-
-
-
-{
-
-&#x20; "name": "Ifeanyichukwu Onukwu",
-
-&#x20; "email": "onu.ife11@gmail.com",
-
-&#x20; "github": "https://github.com/10Johnny"
-
-}
-
+git clone https://github.com/10Johnny/stage1-personal-api.git
+cd stage1-personal-api
